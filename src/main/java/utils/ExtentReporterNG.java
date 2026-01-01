@@ -8,7 +8,7 @@ public class ExtentReporterNG {
 	 public static ExtentReports getReportObjects() {
 		 if(extent ==null)
 		 {
-	    	String path= System.getProperty("user.dir") + "\\reports\\ExtentReport.html";
+	    	String path= System.getProperty("user.dir") + "\\reports\\ExtentReports\\ExtentReport_On"+"_"+TestUtils.generateDate()+".html";
 	    	ExtentSparkReporter sparkReporter = new ExtentSparkReporter(path);
 	        sparkReporter.config().setReportName("Functional Test Automation Report");
 	        sparkReporter.config().setDocumentTitle("Selenium Test Report");

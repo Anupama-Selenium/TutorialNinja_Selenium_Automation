@@ -1,4 +1,4 @@
-package stepDefinations;
+package stepDefinations.api;
 import static io.restassured.RestAssured.given;
 import java.io.IOException;
 import org.testng.Assert;
@@ -22,7 +22,7 @@ public class placeValidationStepdef extends Utils{
 	String getResponse;
 	TestDataBuild data = new TestDataBuild();
 	APIResources resourceAPI;
-	static String placeId;
+	public static String placeId;
 
 	@Given("Add Place Payload {int},{string},{string},{string},{string},{string}")
 	public void add_place_payload(int accuracy, String name, String phone, String address, String website, String language) throws IOException {
