@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-01T12:41:11 IST" name="Default suite" finished-at="2026-01-01T12:41:12 IST" duration-ms="108">
+    <groups>
+    </groups>
+    <test started-at="2026-01-01T12:41:11 IST" name="Default test" finished-at="2026-01-01T12:41:12 IST" duration-ms="108">
+      <class name="utils.TestUtils">
+        <test-method signature="generateDate()[pri:0, instance:utils.TestUtils@2cd76f31]" started-at="2026-01-01T12:41:12 IST" name="generateDate" finished-at="2026-01-01T12:41:12 IST" duration-ms="42" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateDate -->
+      </class> <!-- utils.TestUtils -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
